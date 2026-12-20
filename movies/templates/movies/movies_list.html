@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог фильмов</title>
+</head>
+<body>
+    <h1>Каталог фильмов</h1>
+
+    {% for movie in movies %}
+        <h2>{{ movie.title }}</h2>
+
+        <p>Год: {{ movie.year }}</p>
+        <p>Жанр: {{ movie.genre }}</p>
+        <p>Рейтинг: {{ movie.rating }}</p>
+
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
